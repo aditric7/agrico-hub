@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f8faf8;
+}
+
+/* TOP BAR */
+
+.top-bar{
+    background:#2E7D32;
+    color:#fff;
+    display:flex;
+    justify-content:space-around;
+    padding:10px;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:#2E7D32;
+}
+
+/* PAGE */
+
+.orders-page{
+    width:90%;
+    max-width:900px;
+    margin:50px auto;
+}
+
+.orders-page h1{
+    text-align:center;
+    color:#2E7D32;
+    margin-bottom:35px;
+}
+
+.order-card{
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 6px 18px rgba(0,0,0,.1);
+}
+
+.order-card h3{
+    color:#2E7D32;
+    margin-bottom:15px;
+}
+
+.order-card p{
+    margin:10px 0;
+    font-size:17px;
+}

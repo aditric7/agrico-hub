@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | Agrico Hub</title>
+
+    <link rel="stylesheet" href="css/cart.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="top-bar">
+            <span>🌿 Fresh Organic Products</span>
+            <span>🚚 Free Delivery Above ₹499</span>
+            <span>📞 +91 9000000210</span>
+        </div>
+
+        <div class="navbar">
+
+            <div class="logo">
+
+                <img src="images/logo/logo.jpg" alt="Logo">
+
+                <div>
+                    <h2>Agrico Hub</h2>
+                    <p>Direct from Farmers to Your Home</p>
+                </div>
+
+            </div>
+
+            <div class="search-box">
+
+                <input type="text" placeholder="Search Products...">
+                <button>Search</button>
+
+            </div>
+
+            <div class="nav-links">
+
+    <a href="index.html">🏠 Home</a>
+
+    <a href="cart.html">🛒 Cart</a>
+    <a href="myorders.html">📦 My Orders</a>
+
+    <a href="#" onclick="logout()">🚪 Logout</a>
+
+</div>
+        </div>
+
+    </header>
+
+
+    <!-- ================= PAGE TITLE ================= -->
+
+    <section class="cart-title">
+
+        <h1>🛒 Shopping Cart</h1>
+
+        <p>
+            Review your selected products before checkout.
+        </p>
+
+    </section>
+
+
+    <!-- ================= CART ================= -->
+
+    <section class="cart-container">
+
+        <!-- Products will be inserted by JavaScript -->
+        <div class="cart-items" id="cartItems">
+
+</div>
+
+
+        <!-- Order Summary -->
+
+        <div class="summary">
+
+            <h2>Order Summary</h2>
+
+            <p>Total Items <span id="totalItems">0</span></p>
+
+            <p>Delivery <span>₹40</span></p>
+
+            <p class="grand-total">
+                Grand Total
+                <span id="grandTotal">₹0</span>
+            </p>
+
+            <button class="checkout-btn">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <!-- Footer Here -->
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/cart.js"></script>
+
+</body>
+
+</html>

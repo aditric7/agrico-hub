@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | Agrico Hub</title>
+
+    <link rel="stylesheet" href="css/products.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="top-bar">
+            <span>🌿 Fresh Organic Products</span>
+            <span>🚚 Free Delivery Above ₹499</span>
+            <span>📞 +91 9000000210</span>
+        </div>
+
+        <div class="navbar">
+
+            <div class="logo">
+
+                <img src="images/logo/logo.jpg" alt="Logo">
+
+                <div>
+                    <h2>Agrico Hub</h2>
+                    <p>Direct from Farmers to Your Home</p>
+                </div>
+
+            </div>
+
+            <div class="search-box">
+
+                <input type="text" id="searchInput" placeholder="Search Products...">
+                <button>Search</button>
+
+            </div>
+
+           <div class="nav-links">
+
+    <a href="index.html">🏠 Home</a>
+
+    <a href="cart.html">🛒 Cart</a>
+    
+     <a href="myorders.html">📦 My Orders</a>
+
+    <a href="#" onclick="logout()">🚪 Logout</a>
+
+</div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= PAGE TITLE ================= -->
+
+    <section class="page-title">
+
+        <h1>Fresh Products</h1>
+
+        <p>Choose fresh vegetables, fruits, spices and groceries.</p>
+
+    </section>
+
+<!-- ================= BANNER ================= -->
+
+<section class="banner">
+
+    <img src="images/banner/vegetablebanner.jpg" alt="Fresh Vegetables">
+
+    <div class="banner-content">
+        <h2>Farm Fresh Vegetables</h2>
+        <p>Directly sourced from local farmers with 100% freshness guaranteed.</p>
+        <a href="#products" class="shop-btn">Shop Now</a>
+    </div>
+
+</section>
+
+    <!-- ================= CATEGORY FILTER ================= -->
+
+    <section class="filter-section">
+
+        <button class="filter-btn" data-category="all">All</button>
+
+<button class="filter-btn" data-category="Vegetables">Vegetables</button>
+
+<button class="filter-btn" data-category="Fruits">Fruits</button>
+
+<button class="filter-btn" data-category="Spices">Spices</button>
+
+<button class="filter-btn" data-category="Seeds">Oils & Seeds</button>
+
+<button class="filter-btn" data-category="Grains">Grains & Pulses</button>
+
+<button class="filter-btn" data-category="Herbs">Herbs & Ayurvedic</button>
+
+    </section>
+
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products" id="products">
+
+    <div class="products-grid" id="productsGrid">
+
+    </div>
+
+</section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>🌿 Agrico Hub</h2>
+            <p>
+                Fresh fruits, vegetables and groceries delivered directly from trusted farmers to your doorstep.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Categories</h3>
+
+            <a href="#">Vegetables</a>
+            <a href="#">Fruits</a>
+            <a href="#">Spices</a>
+            <a href="#">Grains & Pulses</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+
+            <p>📞 +91 9000000210</p>
+            <p>📧 info@agricohub.com</p>
+            <p>📍 India</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+        © 2026 Agrico Hub | All Rights Reserved.
+    </div>
+
+</footer>
+ 
+    <script src="js/logout.js"></script>
+
+<script src="js/products.js"></script>
+
+</body>
+
+</html>
