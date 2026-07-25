@@ -35,7 +35,7 @@ console.log("Submit clicked");
 
     try {
 
-        const response = await fetch("http://localhost:5000/api/users/register", {
+        const response = await fetch("https://agrico-hub-backend.onrender.com/api/users/register", {
 
             method: "POST",
 

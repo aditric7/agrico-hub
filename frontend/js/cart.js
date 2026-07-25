@@ -1,5 +1,5 @@
 // ================= GET CART DATA =================
-const API_URL = "http://localhost:5000/api/cart";
+const API_URL = "https://agrico-hub-backend.onrender.com/api/cart";
 
 const cartContainer = document.getElementById("cartItems");
 const token = localStorage.getItem("token");

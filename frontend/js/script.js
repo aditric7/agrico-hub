@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/products";
+const API_URL = "https://agrico-hub-backend.onrender.com/api/products";
 
 async function loadProducts() {
 
@@ -80,7 +80,7 @@ document.addEventListener("click", async function (e) {
 
     try {
 
-        const response = await fetch("http://localhost:5000/api/cart", {
+       const response = await fetch("https://agrico-hub-backend.onrender.com/api/cart", {
 
             method: "POST",
 

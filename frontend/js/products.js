@@ -12,8 +12,7 @@ async function loadProducts() {
 
     try {
 
-        const response = await fetch("http://localhost:5000/api/products");
-
+       const response = await fetch("https://agrico-hub-backend.onrender.com/api/products");
         allProducts = await response.json();
 
         const params = new URLSearchParams(window.location.search);

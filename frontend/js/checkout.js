@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/cart";
+const API_URL = "https://agrico-hub-backend.onrender.com/api/cart";
 
 const checkoutItems = document.getElementById("checkoutItems");
 const itemsCount = document.getElementById("checkoutItemsCount");
@@ -116,8 +116,7 @@ placeOrderBtn.addEventListener("click", async function () {
 
     try {
 
-        const response = await fetch("http://localhost:5000/api/orders", {
-
+        const response = await fetch("https://agrico-hub-backend.onrender.com/api/orders", {
             method: "POST",
 
             headers: {

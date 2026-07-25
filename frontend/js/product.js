@@ -7,7 +7,7 @@ async function loadProduct() {
 
     try {
 
-        const response = await fetch(`http://localhost:5000/api/products/${productId}`);
+       const response = await fetch(`https://agrico-hub-backend.onrender.com/api/products/${productId}`);
 
         if (!response.ok) {
             throw new Error("Product not found");
@@ -53,7 +53,7 @@ async function loadProduct() {
 
             try {
 
-                const response = await fetch("http://localhost:5000/api/cart", {
+               const response = await fetch("https://agrico-hub-backend.onrender.com/api/cart", {
 
                     method: "POST",
 
