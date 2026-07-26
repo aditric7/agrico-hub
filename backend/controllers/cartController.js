@@ -32,6 +32,10 @@ console.log("Body:", req.body);
             quantity
 
         });
+        console.log("Created Cart:", cartItem);
+
+const allCart = await Cart.find();
+console.log("All Cart Documents:", allCart);
 
         res.status(201).json(cartItem);
 
